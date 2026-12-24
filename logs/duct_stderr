@@ -1,0 +1,31 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-24 14:13:46,085 [    INFO] Validating 1 file
+2026-12-24 14:13:50,285 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on TimeIntervals 'trials' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:365: RuntimeWarning: All-NaN slice encountered
+  start_times.append(float(np.nanmin(time_intervals["start_time"][:NELEMS])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-24 14:13:51,029 [    INFO] [1/1] sub-sub-01/sub-sub-01_ses-None.nwb: OK
+2026-12-24 14:13:51,269 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1
+By severity:
+  INFO: 1
+By validator:
+  dandi: 1
+By standard:
+  DANDI-LAYOUT: 1
+2026-12-24 14:13:51,270 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.13.44Z-3856.log
+2026-12-24 14:13:51,835 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.13.51Z-4503.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
